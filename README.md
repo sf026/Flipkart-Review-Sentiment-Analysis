@@ -3,7 +3,7 @@
 ##  Project Overview
 This project performs **sentiment analysis on real-time Flipkart product reviews** using Natural Language Processing (NLP) and Machine Learning techniques. The objective is to classify customer reviews as **positive or negative** and identify key pain points expressed in negative reviews.
 
-The trained sentiment classification model is deployed as a **Flask web application** and hosted on an **AWS EC2 instance** for real-time inference.
+The trained sentiment classification model is deployed as a **Flask web application** for real-time inference.
 
 ---
 
@@ -12,7 +12,6 @@ The trained sentiment classification model is deployed as a **Flask web applicat
 - Analyze customer dissatisfaction through negative reviews
 - Build and evaluate a machine learning-based sentiment classifier
 - Deploy the trained model using Flask
-- Host the application on AWS EC2
 
 ---
 
